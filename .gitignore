@@ -10,7 +10,6 @@ values-secret*
 dist/
 packages/.server-id
 .amplication/storage/
-.env.local
 
 ## Nx
 # See http://help.github.com/ignore-files/ for more about ignoring files.
@@ -34,11 +33,6 @@ node_modules
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
 
 # misc
 /.sass-cache
@@ -58,7 +52,6 @@ Thumbs.db
 
 # Next.js
 .next
-.env.local
 
 src/schema.graphql
 **/prisma/generated-prisma-client
@@ -68,3 +61,8 @@ src/schema.graphql
 
 **/prisma/migrations/dev/
 .nx
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
